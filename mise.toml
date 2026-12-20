@@ -1,15 +1,15 @@
 min_version = "2026.10.21"
 
 [tools]
-node = "26.13.0"
+node = "26.15.1"
 # Keep the standalone pnpm release in sync with package.json#packageManager.
-"aqua:pnpm/pnpm" = "12.17.0"
+"aqua:pnpm/pnpm" = "12.29.0"
 # Rust intentionally tracks the stable channel for this Rust library.
 rust = { version = "stable", profile = "minimal", components = "clippy,rustfmt" }
 "aqua:zizmorcore/zizmor" = "1.31.1"
 
 "cargo:bindgen-cli" = "0.73.2"
-"cargo:cargo-deny" = "0.20.2"
+"cargo:cargo-deny" = "0.22.3"
 
 [settings]
 experimental = true
