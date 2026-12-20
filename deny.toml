@@ -1,5 +1,6 @@
 [advisories]
 ignore = []
+unmaintained = "all"
 
 [licenses]
 allow = [
