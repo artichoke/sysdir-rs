@@ -24,8 +24,7 @@ jobs:
         os:
           - macos-26
           - macos-26-intel
-          - macos-15
-          - macos-15-intel
+          - xcode-27
     env:
       RUSTFLAGS: -D warnings
       RUST_BACKTRACE: 1
@@ -71,7 +70,7 @@ jobs:
 
   build-msrv:
     name: Build (MSRV)
-    runs-on: macos-15
+    runs-on: macos-26
     env:
       CARGO_INCREMENTAL: 0
       RUSTFLAGS: -D warnings
@@ -154,7 +153,7 @@ jobs:
 
   rust:
     name: Lint and format Rust
-    runs-on: macos-15
+    runs-on: macos-26
     env:
       RUSTFLAGS: -D warnings
       RUST_BACKTRACE: 1
